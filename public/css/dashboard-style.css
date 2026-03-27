@@ -1,0 +1,205 @@
+/* Nuevo archivo: dashboard-style.css */
+
+/* Contenedor principal del panel */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+/* Estilos de las pestañas */
+.tab-container {
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 2rem;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Estilos de las tarjetas y formularios */
+.card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    margin-bottom: 2rem;
+}
+
+.card-form {
+    background-color: white;
+    box-shadow: var(--sombra-suave);
+    border: none;
+}
+
+.card-results {
+    border-left: 5px solid var(--azul-oscuro);
+    background-color: #f0f4f7;
+}
+
+.result-title {
+    color: var(--azul-oscuro);
+    border-bottom: 2px solid var(--dorado);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.info-group p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+}
+
+.info-group i {
+    color: var(--verde-agua);
+    margin-right: 10px;
+}
+
+.form-search {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.form-inline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-icon-group {
+    position: relative;
+    width: 100%;
+}
+
+.input-icon-group input {
+    width: 100%;
+    padding-right: 35px; /* Espacio para el ícono */
+}
+
+.icon-search {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ccc;
+    pointer-events: none; /* No interfiere con el input */
+}
+
+/* Estilos de la tabla */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    min-width: 600px;
+}
+
+.table th, .table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th {
+    background-color: var(--gris-oscuro);
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+.table tbody tr:hover {
+    background-color: #eaeaea;
+}
+
+/* Badges y mensajes */
+.badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+.badge-success {
+    background-color: var(--verde-agua);
+}
+
+.badge-warning {
+    background-color: var(--dorado);
+}
+
+.message {
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.message.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.message.warning-message {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+/* Botones */
+.btn-block {
+    width: 100%;
+}
+
+.btn-update, .btn-sm {
+    padding: 8px 12px;
+}
+
+.btn-info {
+    background-color: var(--azul-oscuro);
+    color: white;
+    border: none;
+}
+
+.btn-info:hover {
+    background-color: #1a5e84;
+}
+
+/* Media Queries para responsividad */
+@media (max-width: 768px) {
+    .form-search {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .form-search .btn {
+        margin-top: 10px;
+    }
+
+    .table-responsive {
+        width: 100%;
+    }
+}
