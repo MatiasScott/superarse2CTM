@@ -1,0 +1,23 @@
+services:
+  superar1_congreso_topografia_mineria:
+    build: .
+
+    container_name: superar1_congreso_topografia_mineria
+
+    restart: unless-stopped
+
+    ports:
+      - "8093:80"
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./public/uploads:/var/www/html/public/uploads
+
+    networks:
+      - moodle_net
+
+networks:
+  moodle_net:
+    external: true

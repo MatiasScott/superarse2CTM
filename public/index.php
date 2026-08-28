@@ -1,5 +1,5 @@
 <?php
-define('ROOT_PATH', dirname(__DIR__, 2) . '/landing_superarseCTM/');
+define('ROOT_PATH', dirname(__DIR__) . '/');
 
 // 1. Cargar las dependencias
 require_once(ROOT_PATH . 'app/models/Database.php');

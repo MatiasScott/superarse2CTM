@@ -8,15 +8,17 @@ class InscripcionController
 {
     private $inscripcionModel;
     private $usuarioModel;
-    private $uploadDir = 'uploads/'; // Directorio para guardar archivos subidos (relativo a index.php)
+    private $uploadDir;
 
     public function __construct(InscripcionModel $inscripcionModel, UsuarioModel $usuarioModel, PDO $db)
     {
         $this->inscripcionModel = $inscripcionModel;
         $this->usuarioModel = $usuarioModel;
-        // Asegurarse de que el directorio de carga exista
+
+	$this->uploadDir = dirname(__DIR__, 2) . '/public/uploads/';
+       
         if (!is_dir($this->uploadDir)) {
-            mkdir($this->uploadDir, 0777, true);
+            mkdir($this->uploadDir, 0775, true);
         }
     }
 

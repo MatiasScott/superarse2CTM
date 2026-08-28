@@ -1,0 +1,9 @@
+.git
+.gitignore
+.env
+BDD
+vendor.zip
+app/utils.zip
+public/error_log
+Dockerfile
+docker-compose.yml
